@@ -9,13 +9,13 @@
 [![GitHub Release](https://img.shields.io/github/v/release/Dolfirobots/OnlyProxy?color=Green)](https://github.com/Dolfirobots/OnlyProxy/releases "OnlyProxy Releases")
 [![Discord](https://img.shields.io/discord/1436724374622441556.svg?logo=discord&logoColor=Green&color=Blue&labelColor=Green&label=Discord)](https://discord.gg/m4hhckJe4v "Discord")
 
-**OnlyProxy** ist ein einfaches Minecraft-Plugin für **Spigot/Paper (1.20 – 1.21.10)**.  
+**OnlyProxy** ist ein einfaches Minecraft-Plugin für **Spigot/Paper**.  
 Es schützt deinen Server, indem es nur Spielern erlaubt zu joinen, die über ___deinen___ Proxy joinen.  
 
 ---
 
 ## ✨ Features
-- ✅ Unterstützt **Minecraft 1.20 – 1.21.10**
+- ✅ Unterstützt **Minecraft 1.20 under weiter**
 - ✅ Blockiert direkte Verbindungen ohne Proxy und von andern Proxies die nicht von dir kommen
 - ✅ **Log-System** → Alle Joins werden protokolliert
 - ✅ Leicht zu konfigurieren
