@@ -9,7 +9,7 @@
 [![GitHub Release](https://img.shields.io/github/v/release/Dolfirobots/OnlyProxy?color=Green)](https://github.com/Dolfirobots/OnlyProxy/releases "OnlyProxy Releases")
 [![Discord](https://img.shields.io/discord/1436724374622441556.svg?logo=discord&logoColor=Green&color=Blue&labelColor=Green&label=Discord)](https://discord.gg/m4hhckJe4v "Discord")
 
-**OnlyProxy** is a simple Minecraft plugin for **Spigot/Paper (1.20 – 1.21.11)**.  
+**OnlyProxy** is a simple Minecraft plugin for **Spigot/Paper**.  
 It protects your server by allowing only players who connect through ___your___ proxy.  
 
 ---
